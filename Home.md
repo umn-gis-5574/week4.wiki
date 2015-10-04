@@ -1,0 +1,3 @@
+Welcome to the week4 wiki! Not sure if this is the best forum to share tips, but I am giving it a go anyhow.
+#Viewing a large JSON file
+I ran into a challenge with the CartoDB.js tutorial after copying the viz.json file. It was all formatted as one string, and I wanted to see the structure. I was using Notepad++ to view it. I found a nice plugin to help with that - here is the [link](http://www.sunjw.us/jstoolnpp/help.php) to the help page. I would imagine most text editors / IDEs have a plugin or built-in functionality, but I didn't research that further.
